@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+streamlit
+python-dateutil
+tqdm
+geoip2  # optional — used only if you have a GeoIP2 DB
+

@@ -1,0 +1,4 @@
+Dec 03 04:15:05 server sshd[1024]: Failed password for root from 203.0.113.45 port 55231 ssh2
+Dec 03 04:15:08 server sshd[1024]: Failed password for admin from 203.0.113.45 port 55231 ssh2
+Dec 03 04:20:10 server sshd[1321]: Failed password for root from 198.51.100.23 port 33221 ssh2
+Dec 03 10:22:11 server sshd[1421]: Accepted password for user from 192.168.1.10 port 44221 ssh2
